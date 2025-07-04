@@ -1,0 +1,1028 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flip Kart</title>
+</head>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer"/>
+<style>
+    h2{
+    position: relative;
+    left: 60px;
+    font-style: italic;
+    color: blue;
+    display: flex;
+    flex-wrap: wrap;
+}
+p{
+    position: absolute;
+    top: 27px;
+    left: 60px;
+}
+.m2{
+    position: absolute;
+    border: 2px solid black;
+    border-radius: 12px;
+    width: 400px;
+    height: 30px;
+    top: 25px;
+    left: 200px;
+    background-color: rgb(227, 238, 241);
+}
+.search{
+    position: absolute;
+    left: 570px;
+    top: 35px;
+    font-size: 20px;
+    display: flex;
+    flex-wrap: wrap;
+
+}
+.login{
+    position: absolute;
+    top: 33px;
+    left: 650px;
+    font-size: 17px;
+    background-color: white;
+    /* background: none; */
+    display: flex;
+    flex-wrap: wrap;
+
+}
+button{
+    position: absolute;
+    left: 640px;
+    top: 24px;
+    width: 100px;
+    height: 37px;
+  
+}
+.m3{
+    position: absolute;
+    top: 24px;
+    left: 790px;
+    /* background-color: white; */
+    background: none;
+}
+.cart{
+    position: absolute;
+    top: 34px;
+    left: 800px;
+}
+.m4{
+    position: absolute;
+    top: 24px;
+    left: 970px;
+    width: 210px;
+    background-color: white;
+}
+.store{
+    position: absolute;
+    top: 34px;
+    left: 980px;
+   
+}
+.more{
+    position: absolute;
+    top: 34px;
+    left:1240px ;
+    font-size: 20px;
+}
+.m1a, .m2a, .m3a{
+    display: flex;
+    flex-wrap: wrap;
+    background-color: rgb(243, 241, 241);
+    width: 1200px;
+    height: 240px;
+    padding-right: 10px;
+    
+}
+.n1{
+    position: relative;
+    border: 2px solid rgb(207, 207, 245);
+    width: 110px;
+    height: 140px;
+    top: 20px;
+    left: 30px;
+    border-radius: 12px;
+    background-image: url(./powder.png);
+    
+}
+.n1a{
+    position: absolute;
+    top: 170px;
+    left: 30px;
+    font-size: 20px;
+   
+
+}
+.n2{
+    position: absolute;
+    border: 2px solid rgb(207, 207, 245);
+    width: 110px;
+    height: 140px;
+    top: 110px;
+    left: 190px;
+    border-radius: 12px;
+    background-image: url(./mobile.png);
+    
+}
+.n1b{
+    position: absolute;
+    top: 160px;
+    left: 25px;
+    font-size: 20px;
+   
+
+}
+.n3{
+    position: absolute;
+    border: 2px solid rgb(207, 207, 245);
+    width: 100px;
+    height: 140px;
+    top: 110px;
+    left: 340px;
+    border-radius: 12px;
+    background-image: url(./fashion.png);
+    
+}
+.n1c{
+    position: absolute;
+    top: 160px;
+    left: 20px;
+    font-size: 20px;
+ }
+ .n4{
+    position: absolute;
+    border: 2px solid rgb(207, 207, 245);
+    width: 100px;
+    height: 140px;
+    top: 110px;
+    left: 480px;
+    border-radius: 12px;
+    background-image: url(./electronics.png);
+    
+}
+.n1d{
+    position: absolute;
+    top: 160px;
+    left: 10px;
+    font-size: 20px;
+ }
+.n5{
+    position: absolute;
+    border: 2px solid rgb(207, 207, 245);
+    width: 100px;
+    height: 140px;
+    top: 110px;
+    left: 620px;
+    border-radius: 12px;
+    background-image: url(./funiture.png);
+    
+}
+.n1e{
+    position: absolute;
+    top: 160px;
+    left: 10px;
+    font-size: 20px;
+ }
+ .n6{
+    position: absolute;
+    border: 2px solid rgb(207, 207, 245);
+    width: 100px;
+    height: 140px;
+    top: 110px;
+    left: 760px;
+    border-radius: 12px;
+    background-image: url(./applicance.png);
+    
+}
+.n1f{
+    position: absolute;
+    top: 160px;
+    left: 7px;
+    font-size: 20px;
+ }
+ .n7{
+    position: absolute;
+    border: 2px solid rgb(207, 207, 245);
+    width: 100px;
+    height: 140px;
+    top: 110px;
+    left: 900px;
+    border-radius: 12px;
+    background-image: url(./flight.png);
+    
+}
+.n1g{
+    position: absolute;
+    top: 160px;
+    left: 10px;
+    font-size: 20px;
+ }
+ .n8{
+    position: absolute;
+    border: 2px solid rgb(207, 207, 245);
+    width: 100px;
+    height: 140px;
+    top: 110px;
+    left: 1040px;
+    border-radius: 12px;
+    background-image: url(./toys.png);
+    
+}
+.n1h{
+    position: absolute;
+    top: 160px;
+    left: 10px;
+    font-size: 20px;
+ }
+ .n9{
+    position: absolute;
+    border: 2px solid rgb(207, 207, 245);
+    width: 100px;
+    height: 140px;
+    top: 110px;
+    left: 1180px;
+    border-radius: 12px;
+    background-image: url(./bike.png);
+    
+}
+.n1i{
+    position: absolute;
+    top: 160px;
+    left: 19px;
+    font-size: 20px;
+ }
+
+h4{
+    position: absolute;
+    left: 30px;
+    font-size: 26px;
+    top: 320px;
+}
+.n10{
+    position: relative;
+    border: 2px solid rgb(207, 207, 245);
+    width: 135px;
+    height: 170px;
+    top: 50px;
+    left: 120px;
+    border-radius: 12px;
+    background-image: url(./headset.png);
+    
+}
+.n1j{
+    position: absolute;
+    top: 170px;
+    left: 20px;
+    font-size: 15px;
+   
+
+}
+.n2j{
+    position: absolute;
+    top: 194px;
+    left: 10px;
+    font-size: 15px;
+   
+
+}
+.n11{
+    position: absolute;
+    border: 2px solid rgb(207, 207, 245);
+    width: 135px;
+    height: 170px;
+    top: 394px;
+    left: 310px;
+    border-radius: 12px;
+    background-image: url(./watch.png);
+    
+}
+.n1k{
+    position: absolute;
+    width: 150px;
+    top: 170px;
+    left: 8px;
+    font-size: 15px;
+    }
+.n2k{
+   
+    position: absolute;
+    top: 194px;
+    left: 20px;
+    font-size: 15px;
+   
+
+}
+.n12{
+    position: absolute;
+    border: 2px solid rgb(207, 207, 245);
+    width: 135px;
+    height: 170px;
+    top: 394px;
+    left: 490px;
+    border-radius: 12px;
+    background-image: url(./printers.png);
+    
+}
+.n1l{
+    position: absolute;
+    width: 150px;
+    top: 170px;
+    left: 26px;
+    font-size: 15px;
+    }
+.n2l{
+   
+    position: absolute;
+    top: 194px;
+    left: 18px;
+    font-size: 15px;
+   
+
+}
+
+.n13{
+    position: absolute;
+    border: 2px solid rgb(207, 207, 245);
+    width: 135px;
+    height: 170px;
+    top: 394px;
+    left: 670px;
+    border-radius: 12px;
+    background-image: url(./projector.png);
+    
+}
+.n1m{
+    position: absolute;
+    width: 150px;
+    top: 170px;
+    left: 24px;
+    font-size: 15px;
+    }
+.n2m{
+   
+    position: absolute;
+    top: 194px;
+    left: 16px;
+    font-size: 15px;
+ }
+ .n14{
+    position: absolute;
+    border: 2px solid rgb(207, 207, 245);
+    width: 135px;
+    height: 170px;
+    top: 394px;
+    left: 1030px;
+    border-radius: 12px;
+    background-image: url(./shavers.png);
+    
+}
+.n1n{
+    position: absolute;
+    width: 150px;
+    top: 170px;
+    left: 12px;
+    font-size: 15px;
+    }
+.n2n{
+   
+    position: absolute;
+    top: 194px;
+    left: 16px;
+    font-size: 15px;
+ }
+ .n60{
+    position: absolute;
+    border: 2px solid rgb(207, 207, 245);
+    width: 135px;
+    height: 170px;
+    top: 394px;
+    left: 850px;
+    border-radius: 12px;
+    background-image: url(./funiture.png);
+    
+}
+.n1u{
+    position: absolute;
+    width: 150px;
+    top: 170px;
+    left: 12px;
+    font-size: 15px;
+    }
+.n2u{
+   
+    position: absolute;
+    top: 194px;
+    left: 16px;
+    font-size: 15px;
+ }
+ 
+.o1{
+    position: absolute;
+    left: 30px;
+    font-size: 26px;
+    top: 600px;
+}
+.n15{
+    position: absolute;
+    border: 2px solid rgb(207, 207, 245);
+    width: 140px;
+    height: 170px;
+    top: 684px;
+    left: 130px;
+    border-radius: 12px;
+    background-image: url(./coffee.png);
+    
+}
+.n1o{
+    position: absolute;
+    /* width: 150px; */
+    top: 170px;
+    left: 8px;
+    font-size: 15px;
+    }
+.n2o{
+   
+    position: absolute;
+    top: 194px;
+    left: 15px;
+    font-size: 15px;
+   
+
+}
+.n16{
+    position: absolute;
+    border: 2px solid rgb(207, 207, 245);
+    width: 140px;
+    height: 170px;
+    top: 684px;
+    left: 320px;
+    border-radius: 12px;
+    background-image: url(./stationary.png);
+    
+}
+.n1p{
+    position: absolute;
+    width: 150px;
+    top: 170px;
+    left: 2px;
+    font-size: 15px;
+    }
+.n2p{
+   
+    position: absolute;
+    top: 194px;
+    left: 20px;
+    font-size: 15px;
+   
+
+}
+.n17{
+    position: absolute;
+    border: 2px solid rgb(207, 207, 245);
+    width: 140px;
+    height: 170px;
+    top: 684px;
+    left: 500px;
+    border-radius: 12px;
+    background-image: url(./cycles.png);
+    
+}
+.n1q{
+    position: absolute;
+    width: 150px;
+    top: 170px;
+    left: 8px;
+    font-size: 15px;
+    }
+.n2q{
+   
+    position: absolute;
+    top: 194px;
+    left: 11px;
+    font-size: 15px;
+   
+
+}
+.n18{
+    position: absolute;
+    border: 2px solid rgb(207, 207, 245);
+    width: 140px;
+    height: 170px;
+    top: 684px;
+    left: 680px;
+    border-radius: 12px;
+    background-image: url(./gym.png);
+    
+}
+.n1r{
+    position: absolute;
+    width: 150px;
+    top: 170px;
+    left: 8px;
+    font-size: 15px;
+    }
+.n2r{
+   
+    position: absolute;
+    top: 194px;
+    left: 14px;
+    font-size: 15px;
+   
+
+}
+.n19{
+    position: absolute;
+    border: 2px solid rgb(207, 207, 245);
+    width: 140px;
+    height: 170px;
+    top: 684px;
+    left: 860px;
+    border-radius: 12px;
+    background-image: url(./car.png);
+    
+}
+.n1s{
+    position: absolute;
+    width: 150px;
+    top: 170px;
+    left: 8px;
+    font-size: 15px;
+    }
+.n2s{
+   
+    position: absolute;
+    top: 194px;
+    left: 11px;
+    font-size: 15px;
+   
+
+}
+.n20{
+    position: absolute;
+    border: 2px solid rgb(207, 207, 245);
+    width: 140px;
+    height: 170px;
+    top: 684px;
+    left: 1050px;
+    border-radius: 12px;
+    background-image: url(./action\ .png);
+    
+}
+.n1t{
+    position: absolute;
+    width: 150px;
+    top: 170px;
+    left: 8px;
+    font-size: 15px;
+    }
+.n2t{
+   
+    position: absolute;
+    top: 194px;
+    left: 11px;
+    font-size: 15px;
+   
+
+}
+.m4a{
+    background-color: rgb(226, 236, 240);
+    width: 100vw;
+    height: 260px;
+}
+.p1{
+    position: absolute;
+    left: 30px;
+    font-size: 16px;
+    top: 900px;
+    color: rgb(90, 90, 90);
+}
+.n21{
+    position: absolute;
+    top: 950px;
+    color: rgb(156, 156, 156);
+}
+.q1{
+    position: absolute;
+    left: 30px;
+    font-size: 16px;
+    top: 1010px;
+    color: rgb(90, 90, 90);
+}
+.n22{
+    position: absolute;
+    top: 1050px;
+    color: rgb(156, 156, 156);
+}
+.m5a{
+    background-color: black;
+    width: 1290px;
+    height: 340px;
+}
+
+.n23{
+    
+    top: 1200px;
+    left: 60px;
+    font-size: 12px;
+    color: rgb(156, 156, 156);
+}
+.n24{
+    position: absolute;
+    top: 1230px;
+    left: 60px;
+    font-size: 12px;
+    color: white;
+}
+.n25{
+    position: absolute;
+    top: 1259px;
+    left: 60px;
+    font-size: 12px;
+    color: white;
+}.n26{
+    position: absolute;
+    top: 1287px;
+    left: 60px;
+    font-size: 12px;
+    color: white;
+}.n27{
+    position: absolute;
+    top: 1310px;
+    left: 60px;
+    font-size: 12px;
+    color: white;
+}.n28{
+    position: absolute;
+    top: 1338px;
+    left: 60px;
+    font-size: 12px;
+    color: white;
+}.n29{
+    position: absolute;
+    top: 1365px;
+    left: 60px;
+    font-size: 12px;
+    color: white;
+}
+.n30{
+    position:absolute;
+    top: 1200px;
+    left: 200px;
+    font-size: 12px;
+    color: rgb(156, 156, 156);
+}
+.n31{
+    position: absolute;
+    top: 1240px;
+    left: 220px;
+    font-size: 12px;
+    color: white;
+}.n32{
+    position: absolute;
+    top: 1270px;
+    left: 220px;
+    font-size: 12px;
+    color: white;
+}.n33{
+    position: absolute;
+    top: 1300px;
+    left: 220px;
+    font-size: 12px;
+    color: white;
+}
+.n34{
+    position:absolute;
+    top: 1200px;
+    left: 360px;
+    font-size: 12px;
+    color: rgb(156, 156, 156);
+}
+.n35{
+    position: absolute;
+    top: 1240px;
+    left: 360px;
+    font-size: 12px;
+    color: white;
+}.n36{
+    position: absolute;
+    top: 1270px;
+    left: 360px;
+    font-size: 12px;
+    color: white;
+}.n37{
+    position: absolute;
+    top: 1300px;
+    left: 360px;
+    font-size: 12px;
+    color: white;
+}
+.n38{
+    position: absolute;
+    top: 1330px;
+    left: 360px;
+    font-size: 12px;
+    color: white;
+}
+.n39{
+    position:absolute;
+    top: 1200px;
+    left: 520px;
+    font-size: 12px;
+    color: rgb(156, 156, 156);
+}.n40{
+    position: absolute;
+    top: 1240px;
+    left: 520px;
+    font-size: 12px;
+    color: white;
+}.n41{
+    position: absolute;
+    top: 1270px;
+    left: 520px;
+    font-size: 12px;
+    color: white;
+}
+.n42{
+    position: absolute;
+    top: 1300px;
+    left: 520px;
+    font-size: 12px;
+    color: white;
+}
+.n43{
+    position: absolute;
+    top: 1330px;
+    left: 520px;
+    font-size: 12px;
+    color: white;
+}
+.n44{
+    position: absolute;
+    top: 1360px;
+    left: 520px;
+    font-size: 12px;
+    color: white;
+}
+.n45{
+    position:absolute;
+    top: 1200px;
+    left: 680px;
+    font-size: 12px;
+    color: rgb(156, 156, 156);
+}
+.n46{
+    position: absolute;
+    top: 1240px;
+    left: 680px;
+    font-size: 12px;
+    color: white;
+}.n47{
+    position: absolute;
+    top: 1270px;
+   left: 680px;
+   font-size: 12px;
+    color: white;
+}
+.n48{
+    position: absolute;
+    top: 1300px;
+   left: 680px;
+   font-size: 12px;
+    color: white;
+}
+.n49{
+    position: absolute;
+    top: 1330px;
+   left: 680px;
+   font-size: 12px;
+    color: white;
+}
+.n50{
+    position: absolute;
+    top: 1360px;
+   left: 680px;
+   font-size: 12px;
+    color: white;
+}
+.n51{
+    position:absolute;
+    top: 1400px;
+   left: 680px;
+   font-size: 12px;
+    color: rgb(156, 156, 156);
+}
+.facebook{
+    position: absolute;
+    top: 1450px;
+   left: 680px;
+   font-size: 12px;
+    color: white;
+}
+.youtube{
+    position: absolute;
+    top: 1450px;
+    left: 706px;
+    color: white;
+}
+.twitter{
+    position: absolute;
+    top: 1450px;
+    left: 736px;
+    color: white;
+}
+.insta{
+    position: absolute;
+    top: 1450px;
+    left: 766px;
+    color: white;
+    font-size: 19px;
+}
+.n51{
+    position: absolute;
+    top: 1200px;
+    left: 880px;
+    color:rgb(156, 156, 156); ;
+}
+.n52{
+    position: absolute;
+    top: 1240px;
+    width: 500px;
+    left: 880px;
+    font-size: 12px;
+    color:white;
+}
+.n53{
+    position: absolute;
+    top: 1270px;
+    width: 500px;
+    left: 880px;
+    font-size: 12px;
+    color:white;
+}
+.n54{
+    position: absolute;
+    top: 1300px;
+    width: 500px;
+    left: 880px;
+    font-size: 12px;
+    color:white;
+}
+.n55{
+    position: absolute;
+    top: 1330px;
+    width: 500px;
+    left: 880px;
+    font-size: 12px;
+    color:white;
+}
+.n56{
+    position: absolute;
+    top: 1360px;
+    width: 500px;
+    left: 880px;
+    font-size: 12px;
+    color:white;
+}
+.n57{
+    position: absolute;
+    top: 1390px;
+    width: 500px;
+    left: 880px;
+    font-size: 12px;
+    color:white;
+}
+.n58{
+    position: absolute;
+    top: 1420px;
+    width: 500px;
+    left: 880px;
+    font-size: 12px;
+    color:white;
+}
+.n59{
+    position: absolute;
+    top: 1427px;
+    width: 500px;
+    left: 940px;
+    color:blue;
+    font-size: 17px;
+}
+</style>
+<body>
+
+    <div class="main">
+       <h2> <b>Flipkart</b></h2>
+        <p>Explore Plus</p>
+       <input type="text" placeholder="Search products, Brands and more" class="m1a"><i class="fa-solid fa-search search"></i>
+       <button>Login</button>
+       <i class="fa-solid fa-circle-user login"></i>
+        <button class="m3">Cart</button>
+        <i class="fa-solid fa-cart-shopping cart"></i>
+        <button class="m4">Become a seller</button>
+        <i class="fa-solid fa-store store"></i>
+        <i class="fa-solid fa-ellipsis-vertical more"></i>
+    </div>
+    <br>
+    <div class="m1a">
+        <div class="n1"><span class="n1a">Kilos</span></div>
+        <div class="n2"><span class="n1b">Mobiles</span></div>
+        <div class="n3"><span class="n1c">Fashion</span></div>
+        <div class="n4"><span class="n1d">Electronics</span></div>
+        <div class="n5"><span class="n1e">Funiture</span></div>
+        <div class="n6"><span class="n1f">Applicances</span></div>
+        <div class="n7"><span class="n1g">Flights</span></div>
+        <div class="n8"><span class="n1h">Beauty, Toys more</span></div>
+        <div class="n9"><span class="n1i">Bike</span></div>
+    </div>
+    <br>
+    <div class="m2a">
+        <h4>Best of Elecronics</h4>
+        <div class="m1b">
+            <div class="n10"><span class="n1j">Headse..</span><span class="n2j"><b>Grab Now</b></span></div>
+            <div class="n11"><span class="n1k">Fastrack Smartwa...</span><span class="n2k"><b>From$1,399</b></span></div>
+            <div class="n12"><span class="n1l">Pinters</span><span class="n2l"><b>From$3,999</b></span></div>
+            <div class="n13"><span class="n1m">Projector</span><Span class="n2m"><b>From$6,990</b></Span></div>
+            <div class="n14"><span class="n1n">Best of Shave..</span><span class="n2n"><b>From$6,990</b></span></div>
+            <div class="n60"><span class="n1u">Funiture</span><span class="n2u">From$69,999</span></div>
+        </div>
+    </div>
+    <br>
+    <div class="m3a">
+        <h4 class="o1">Beauty,Toys, Food and More</h4>
+        <div class="n15"><span class="n1o">Coffee powder</span><span class="n2o"><b>Upto80% off</b></span></div>
+        <div class="n16"><span class="n1p">Top selling sta...</span><span class="n2p"><b>From$49</b></span></div>
+        <div class="n17"><span class="n1q">Geares cycles</span><span class="n2q"><b>Upto70%off</b></span></div>
+        <div class="n18"><span class="n1r">Gym Essentials</span><Span class="n2r"><b>From$139</b></Span></div>
+        <div class="n19"><span class="n1s">Remote controls to.</span><span class="n2s"><b>Up to80%off</b></span></div>
+        <div class="n20"><span class="n1t">Best of action toys</span><span class="n2t"><b>Up to70%off</b></span></div>
+    </div>
+    <br>
+    <div class="m4a">
+        <h5 class="p1">Books,Sports and Games</h5>
+        <p class="n21">Work hard and no play? We don't in that. Get access to best-selling fiction and non-fiction books by your favourite authors, thrilling English and Indian blockblusters, most-wanted gaming consoles, and a temping range of fitness and sports gadgets and equiptment bound to inspire you to get moving. </p>
+        <h5 class="q1">Grocery/Supermart</h5>
+        <p class="n22">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Eaque animi, sequi fugit explicabo amet modi itaque voluptate ea ratione consectetur aliquam eos atque maxime ipsam unde natus nisi est quia illum sunt perferendis ducimus, necessitatibus saepe? Facere ad a, sint vitae praesentium sequi odio officia quidem repellendus nostrum obcaecati at, cum ab voluptates soluta cupiditate laboriosam. Laboriosam deleniti unde voluptates.</p>
+    </div>
+    <div class="m5a">
+        <div class="r1">
+           <p class="n23">ABOUT</p>
+           <p class="n24">Contact Us</p>
+           <p class="n25">About Us</p>
+           <p class="n26">Careers</p>
+           <p class="n27">Flipkart Stories</p>
+           <p class="n28">Press</p>
+           <p class="n29">Corporate Information</p>
+        </div>
+        <div class="r2">
+            <p class="n30">GROUP COMPANIES</p>
+            <p class="n31">Myntra</p>
+            <p class="n32">Cleartrip</p>
+            <p class="n33">Shopsy</p>
+        </div>
+        <div class="r3">
+            <p class="n34">HELP</p>
+            <p class="n35">Payments</p>
+            <p class="n36">Shipping</p>
+            <p class="n37">Cancellation & Returns</p>
+            <p class="n38">FAQ</p>
+        </div>
+        <div class="r4">
+            <p class="n39">CONSUMER POLICY</p>
+            <p class="n40">Cancellattion & Returns</p>
+            <p class="n41">Terms of Use</p>
+            <p class="n42">Security</p>
+            <p class="n43">Privacy</p>
+            <p class="n44">ERP Complicance</p>
+            
+         </div>
+         <div class="r5">
+            <p class="n45">Mail Us:</p>
+            <p class="n46">Flipkart Internet Private Limited,</p>
+            <p class="n47">Buildingd Alyssa, Begonia&</p>
+            <p class="n48">Clove Embassy Tech Village,</p>
+            <p class="n49">Bengaluru, 560103,</p>
+            <p class="n50">Karnataka, India</p>
+         </div>
+         <p class="n51">Social:</p>
+         <i class="fa-brands fa-facebook facebook"></i>
+         <i class="fa-brands fa-youtube youtube"></i>
+         <i class="fa-brands fa-square-twitter twitter"></i>
+         <i class="fa-brands fa-instagram insta"></i>
+    </div>
+    <div class="r6">
+        <p class="n51">Registered Office Address</p>
+        <p class="n52">Flipkart Internet Private Limited,</p>
+        <p class="n53">Buildingd Alyssa, Begonia&</p>
+        <p class="n54">Clove Embassy Tech Village,</p>
+        <p class="n55">Bengaluru, 560103,</p>
+        <p class="n56">Karnataka, India</p>
+        <p class="n57">CIN : U51109KA2012PTC066107</p>
+        <p class="n58">Telephone :</p><span class="n59">044-45614700 / 044-67415800</span>
+    </div>
+        
+</body>
+</html>
